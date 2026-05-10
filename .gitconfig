@@ -1,0 +1,11 @@
+[alias]
+    s = status
+    a = add
+	  f = fetch
+	  co = checkout
+	  cm = commit -m
+	  pick = cherry-pick
+	  unstage = restore --staged
+	
+	  # Undo last local commit
+    undocl = reset --soft HEAD~1
